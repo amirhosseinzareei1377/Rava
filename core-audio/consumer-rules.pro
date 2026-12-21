@@ -1,0 +1,2 @@
+-keep class com.rava.core.audio.nativeengine.NativeAudioBridge { *; }
+-keep class org.webrtc.** { *; }

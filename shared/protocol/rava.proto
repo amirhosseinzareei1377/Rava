@@ -1,0 +1,451 @@
+syntax = "proto3";
+
+package rava.link.v1;
+
+option java_package = "com.rava.core.protocol.proto";
+option java_outer_classname = "RavaLinkProto";
+option java_multiple_files = true;
+option swift_prefix = "RavaLink";
+
+// ============================================================================
+// RAVA Link v1 — Cross-Platform Wire Protocol (Android Gateway <-> iPhone)
+// Shared single source of truth for Kotlin (Protobuf-JavaLite) and Swift.
+// ============================================================================
+
+enum ProtocolVersion {
+  PROTOCOL_VERSION_UNSPECIFIED = 0;
+  PROTOCOL_VERSION_V1 = 1;
+}
+
+enum MessageType {
+  MESSAGE_TYPE_UNSPECIFIED = 0;
+  HELLO = 1;
+  HELLO_ACK = 2;
+  PAIR_REQUEST = 3;
+  PAIR_CONFIRM = 4;
+  CAPABILITIES = 5;
+  HEARTBEAT = 6;
+  HEARTBEAT_ACK = 7;
+  STATE_SYNC = 8;
+  CALL_INCOMING = 9;
+  CALL_OUTGOING_REQUEST = 10;
+  CALL_STATE = 11;
+  CALL_ANSWER = 12;
+  CALL_REJECT = 13;
+  CALL_END = 14;
+  CALL_HOLD = 15;
+  CALL_RESUME = 16;
+  CALL_MUTE = 17;
+  CALL_DTMF = 18;
+  SIM_LIST = 19;
+  SIM_SELECT = 20;
+  SMS_SEND = 21;
+  SMS_RECEIVED = 22;
+  SMS_STATUS = 23;
+  CONTACT_SYNC = 24;
+  AUDIO_OFFER = 25;
+  AUDIO_ANSWER = 26;
+  ICE_CANDIDATE = 27;
+  TRANSPORT_STATUS = 28;
+  DEVICE_STATUS = 29;
+  ERROR = 30;
+  UNPAIR = 31;
+}
+
+// Authoritative call states — Android Telecom is the single source of truth.
+enum CallState {
+  CALL_STATE_UNSPECIFIED = 0;
+  IDLE = 1;
+  DIALING = 2;
+  RINGING = 3;
+  CONNECTING = 4;
+  ACTIVE = 5;
+  HELD = 6;
+  DISCONNECTING = 7;
+  ENDED = 8;
+  FAILED = 9;
+}
+
+enum CompatibilityClass {
+  COMPATIBILITY_CLASS_UNSPECIFIED = 0;
+  FULLY_SUPPORTED = 1;
+  CALL_CONTROL_ONLY = 2;
+  MESSAGING_ONLY = 3;
+  AUDIO_UNAVAILABLE = 4;
+  REQUIRES_SETUP = 5;
+  UNTESTED = 6;
+  UNSUPPORTED = 7;
+}
+
+enum TransportMode {
+  TRANSPORT_MODE_UNSPECIFIED = 0;
+  LOCAL_WIFI = 1;
+  BLE_GATT = 2;
+  INTERNET_WEBRTC = 3;
+  AUTOMATIC = 4;
+}
+
+enum AudioProviderKind {
+  AUDIO_PROVIDER_KIND_UNSPECIFIED = 0;
+  NONE_UNAVAILABLE = 1;
+  USB_AUDIO_BRIDGE = 2;
+  BLUETOOTH_HFP_BRIDGE = 3;
+  SYSTEM_TELEPHONY_PRIVILEGED = 4;
+  CARRIER_SIP_FORWARDING = 5;
+}
+
+enum ErrorCode {
+  ERROR_CODE_UNSPECIFIED = 0;
+  ERR_UNSUPPORTED_PROTOCOL_VERSION = 1001;
+  ERR_UNAUTHORIZED_SESSION = 1002;
+  ERR_REPLAY_DETECTED = 1003;
+  ERR_PAIRING_EXPIRED = 1004;
+  ERR_PAIRING_REJECTED = 1005;
+  ERR_DUPLICATE_MESSAGE = 1006;
+  ERR_TIMEOUT = 1007;
+  ERR_INVALID_PAYLOAD = 1008;
+  ERR_PERMISSION_MISSING = 2001;
+  ERR_DEFAULT_DIALER_REQUIRED = 2002;
+  ERR_CELLULAR_AUDIO_UNAVAILABLE = 2003;
+  ERR_EMERGENCY_CALL_BLOCKED_ON_BRIDGE = 2004;
+  ERR_CALL_NOT_FOUND = 2005;
+  ERR_INVALID_CALL_TRANSITION = 2006;
+  ERR_SIM_UNAVAILABLE = 2007;
+  ERR_SMS_SEND_FAILED = 3001;
+  ERR_SMS_CONSENT_REQUIRED = 3002;
+  ERR_CONTACTS_CONSENT_REQUIRED = 3003;
+  ERR_TRANSPORT_DEGRADED = 4001;
+  ERR_RATE_LIMITED = 4002;
+  ERR_INTERNAL = 5000;
+}
+
+// Required top-level wire envelope for every RAVA Link v1 message.
+message RavaEnvelope {
+  uint32 protocol_version = 1;         // Must be 1 for RAVA Link v1
+  string message_id = 2;               // UUIDv4 unique per logical operation (idempotency key)
+  string session_id = 3;               // Ephemeral session UUID established post-pairing
+  string device_id = 4;                // Stable anonymous sender device UUID
+  uint64 sequence_number = 5;          // Strictly monotonic per-session sender sequence (replay protection)
+  int64 timestamp = 6;                 // Unix epoch milliseconds (UTC)
+  MessageType message_type = 7;        // Explicit discriminator matching oneof payload
+  string correlation_id = 8;           // References request message_id for ACKs/responses/errors
+
+  oneof payload {
+    HelloPayload hello = 10;
+    HelloAckPayload hello_ack = 11;
+    PairRequestPayload pair_request = 12;
+    PairConfirmPayload pair_confirm = 13;
+    CapabilitiesPayload capabilities = 14;
+    HeartbeatPayload heartbeat = 15;
+    HeartbeatAckPayload heartbeat_ack = 16;
+    StateSyncPayload state_sync = 17;
+    CallIncomingPayload call_incoming = 18;
+    CallOutgoingRequestPayload call_outgoing_request = 19;
+    CallStatePayload call_state = 20;
+    CallActionPayload call_answer = 21;
+    CallActionPayload call_reject = 22;
+    CallActionPayload call_end = 23;
+    CallActionPayload call_hold = 24;
+    CallActionPayload call_resume = 25;
+    CallMutePayload call_mute = 26;
+    CallDtmfPayload call_dtmf = 27;
+    SimListPayload sim_list = 28;
+    SimSelectPayload sim_select = 29;
+    SmsSendPayload sms_send = 30;
+    SmsReceivedPayload sms_received = 31;
+    SmsStatusPayload sms_status = 32;
+    ContactSyncPayload contact_sync = 33;
+    AudioSdpPayload audio_offer = 34;
+    AudioSdpPayload audio_answer = 35;
+    IceCandidatePayload ice_candidate = 36;
+    TransportStatusPayload transport_status = 37;
+    DeviceStatusPayload device_status = 38;
+    ErrorPayload error = 39;
+    UnpairPayload unpair = 40;
+  }
+}
+
+// --- Session & Pairing ---
+
+message HelloPayload {
+  uint32 min_supported_version = 1;
+  uint32 max_supported_version = 2;
+  string device_name = 3;
+  string platform = 4;                 // "android" or "ios"
+  string os_version = 5;
+  string app_version = 6;
+  bytes ephemeral_x25519_public_key = 7;
+  bytes nonce = 8;                     // 32-byte CSPRNG challenge
+}
+
+message HelloAckPayload {
+  uint32 negotiated_version = 1;
+  string session_id = 2;
+  string device_name = 3;
+  bytes ephemeral_x25519_public_key = 4;
+  bytes nonce = 5;
+  bytes transcript_signature = 6;      // Signature over handshake transcript using long-term identity key
+  bool requires_pairing = 7;
+}
+
+message PairRequestPayload {
+  string pairing_token_id = 1;         // Short-lived pairing session identifier (TTL <= 120s)
+  bytes identity_public_key = 2;       // Long-term device public key (Ed25519 / P-256)
+  bytes ephemeral_public_key = 3;      // Session ECDH key
+  string device_name = 4;
+  string device_model = 5;
+  string sas_code_commitment = 6;      // SHA-256 commitment of 6-digit SAS verification code
+  int64 expires_at_epoch_ms = 7;
+}
+
+message PairConfirmPayload {
+  string pairing_token_id = 1;
+  bool user_confirmed = 2;
+  string sas_code_verified = 3;        // 6-digit human-verified SAS code
+  bytes identity_public_key = 4;
+  bytes confirmation_mac = 5;          // HMAC-SHA256 over pairing transcript
+}
+
+message UnpairPayload {
+  string reason = 1;
+  bool revoke_all_sessions = 2;
+}
+
+// --- Capabilities & Heartbeat ---
+
+message CapabilitiesPayload {
+  CompatibilityClass compatibility_class = 1;
+  AudioProviderKind active_audio_provider = 2;
+  bool can_manage_calls = 3;
+  bool can_read_call_state = 4;
+  bool can_capture_cellular_downlink = 5;
+  bool can_inject_cellular_uplink = 6;
+  bool can_sync_sms = 7;
+  bool can_sync_contacts = 8;
+  bool ble_voice_verified = 9;         // Always false unless benchmarked & verified
+  repeated TransportMode supported_transports = 10;
+  repeated uint32 supported_audio_frame_ms = 11; // e.g. [10, 20]
+  string audio_limitation_reason = 12; // Explicit explanation if cellular audio is unavailable
+  string compatibility_db_version = 13;
+}
+
+message HeartbeatPayload {
+  uint64 client_monotonic_ms = 1;
+  TransportMode active_transport = 2;
+}
+
+message HeartbeatAckPayload {
+  uint64 echoed_client_monotonic_ms = 1;
+  uint64 gateway_monotonic_ms = 2;
+  TransportMode active_transport = 3;
+}
+
+// --- Authoritative State Sync & Call Control ---
+
+message StateSyncPayload {
+  repeated CallStatePayload active_calls = 1;
+  SimListPayload sims = 2;
+  DeviceStatusPayload device_status = 3;
+  TransportStatusPayload transport_status = 4;
+  CapabilitiesPayload capabilities = 5;
+  uint64 state_revision = 6;
+}
+
+message CallIncomingPayload {
+  string call_id = 1;
+  string remote_number = 2;
+  string caller_display_name = 3;
+  int32 subscription_id = 4;
+  string sim_display_name = 5;
+  bool is_volte = 6;
+  bool is_wifi_calling = 7;
+  bool has_audio_bridge_ready = 8;
+  int64 started_at_epoch_ms = 9;
+}
+
+message CallOutgoingRequestPayload {
+  string idempotency_key = 1;
+  string destination_number = 2;
+  int32 subscription_id = 3;           // -1 for default voice SIM
+  bool explicit_user_initiated = 4;    // Must be true; gateway refuses automated dialing
+}
+
+message CallStatePayload {
+  string call_id = 1;
+  CallState state = 2;
+  string remote_number = 3;
+  string caller_display_name = 4;
+  int32 subscription_id = 5;
+  bool is_muted = 6;
+  bool is_held = 7;
+  bool is_incoming = 8;
+  bool is_volte = 9;
+  bool is_wifi_calling = 10;
+  int64 connected_at_epoch_ms = 11;
+  int64 duration_ms = 12;
+  string disconnect_cause = 13;        // Populated when state == ENDED or FAILED
+  string audio_route = 14;             // e.g. "USB_HEADSET", "BLUETOOTH", "EARPIECE", "SPEAKER"
+  uint64 state_revision = 15;
+}
+
+message CallActionPayload {
+  string call_id = 1;
+  string reason = 2;                   // Optional rejection/disconnect reason
+}
+
+message CallMutePayload {
+  string call_id = 1;
+  bool muted = 2;
+}
+
+message CallDtmfPayload {
+  string call_id = 1;
+  string digit = 2;                    // Single DTMF character: '0'-'9', '*', '#', 'A'-'D'
+  uint32 duration_ms = 3;
+}
+
+// --- Dual SIM ---
+
+message SimInfo {
+  int32 subscription_id = 1;
+  int32 slot_index = 2;
+  string carrier_name = 3;
+  string display_name = 4;
+  string country_iso = 5;
+  string phone_number_masked = 6;
+  bool is_default_voice = 7;
+  bool is_default_sms = 8;
+  bool is_volte_enabled = 9;
+  bool is_wifi_calling_enabled = 10;
+  int32 signal_strength_dbm = 11;
+  int32 signal_level = 12;             // 0..4
+}
+
+message SimListPayload {
+  repeated SimInfo sims = 1;
+  int32 default_voice_subscription_id = 2;
+  int32 default_sms_subscription_id = 3;
+}
+
+message SimSelectPayload {
+  int32 subscription_id = 1;
+  bool for_voice = 2;
+  bool for_sms = 3;
+}
+
+// --- SMS & Contacts ---
+
+message SmsSendPayload {
+  string local_message_id = 1;
+  string recipient_number = 2;
+  string body = 3;                     // UTF-8; gateway handles Persian/Arabic UCS-2 multipart automatically
+  int32 subscription_id = 4;
+}
+
+message SmsReceivedPayload {
+  string message_id = 1;
+  string thread_id = 2;
+  string sender_number = 3;
+  string normalized_sender = 4;        // +98 E.164 normalized when applicable
+  string body = 5;
+  int32 subscription_id = 6;
+  int64 received_at_epoch_ms = 7;
+  bool is_sensitive_otp = 8;           // True when OTP detected; hide from lock-screen preview by default
+  bool is_read = 9;
+}
+
+enum SmsDeliveryStatus {
+  SMS_DELIVERY_STATUS_UNSPECIFIED = 0;
+  SMS_QUEUED = 1;
+  SMS_SENT = 2;
+  SMS_DELIVERED = 3;
+  SMS_FAILED = 4;
+  SMS_READ_SYNCED = 5;
+  SMS_DELETED_LOCAL = 6;
+}
+
+message SmsStatusPayload {
+  string local_message_id = 1;
+  SmsDeliveryStatus status = 2;
+  int32 part_count = 3;
+  int32 parts_delivered = 4;
+  string error_detail = 5;
+  int64 updated_at_epoch_ms = 6;
+}
+
+message ContactRecord {
+  string contact_id = 1;
+  string display_name = 2;
+  repeated string phone_numbers_normalized = 3; // E.164 (+98...)
+  repeated string phone_numbers_raw = 4;
+  string avatar_hash = 5;              // Optional; avatar bytes transferred only with explicit consent
+  bytes avatar_jpeg_thumbnail = 6;
+  int64 updated_at_epoch_ms = 7;
+  bool deleted = 8;
+}
+
+message ContactSyncPayload {
+  uint64 sync_cursor = 1;
+  bool is_full_sync = 2;
+  bool has_more = 3;
+  repeated ContactRecord contacts = 4;
+}
+
+// --- WebRTC Media Signaling ---
+
+message AudioSdpPayload {
+  string call_id = 1;
+  string sdp = 2;                      // RFC 4566 SDP (Opus mono, FEC, DTX, 10/20ms ptime)
+  uint32 preferred_frame_ms = 3;       // 10 or 20
+  uint32 target_bitrate_bps = 4;
+  bool fec_enabled = 5;
+  bool dtx_enabled = 6;
+}
+
+message IceCandidatePayload {
+  string call_id = 1;
+  string sdp_mid = 2;
+  int32 sdp_mline_index = 3;
+  string candidate = 4;
+}
+
+// --- Telemetry & Diagnostics (Zero PII / Zero Audio / Zero Secrets) ---
+
+message TransportStatusPayload {
+  TransportMode active_mode = 1;
+  TransportMode preferred_mode = 2;
+  bool connected = 3;
+  uint32 rtt_ms = 4;
+  float jitter_ms = 5;
+  float packet_loss_percent = 6;
+  uint32 estimated_bandwidth_kbps = 7;
+  bool handover_in_progress = 8;
+  string last_disconnect_reason = 9;
+  uint64 connection_uptime_ms = 10;
+}
+
+message DeviceStatusPayload {
+  int32 battery_percent = 1;
+  bool is_charging = 2;
+  string thermal_status = 3;           // NONE, LIGHT, MODERATE, SEVERE, CRITICAL
+  bool screen_locked = 4;
+  bool doze_mode_active = 5;
+  bool battery_optimization_ignored = 6;
+  bool is_default_dialer = 7;
+  AudioProviderKind audio_provider = 8;
+  bool audio_provider_ready = 9;
+  string active_audio_route = 10;
+  bool microphone_muted = 11;
+  string manufacturer = 12;
+  string model = 13;
+  string android_version = 14;
+  string firmware_version = 15;
+  CompatibilityClass compatibility_class = 16;
+}
+
+message ErrorPayload {
+  ErrorCode code = 1;
+  string message = 2;
+  bool retryable = 3;
+  uint32 retry_after_ms = 4;
+}

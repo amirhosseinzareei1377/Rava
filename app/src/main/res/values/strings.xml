@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RAVA</string>
+    <string name="notif_channel_gateway">RAVA Gateway Service</string>
+    <string name="notif_channel_gateway_desc">Shows live cellular bridge connection status with your paired iPhone.</string>
+    <string name="notif_title_connected">RAVA Active — Connected to iPhone</string>
+    <string name="notif_title_standby">RAVA Ready — Waiting for iPhone</string>
+    <string name="notif_body_template">Transport: %1$s • Audio: %2$s</string>
+</resources>

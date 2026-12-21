@@ -1,0 +1,580 @@
+> Task :clean UP-TO-DATE
+
+> Task :core-audio:externalNativeBuildCleanDebug
+Clean rava_audio_engine-armeabi-v7a
+Clean rava_audio_engine-arm64-v8a
+Clean rava_audio_engine-x86_64
+
+> Task :core-security:clean
+> Task :core-audio:externalNativeBuildCleanRelease
+> Task :core-messaging:clean
+> Task :core-messaging:preBuild UP-TO-DATE
+> Task :core-messaging:preDebugBuild UP-TO-DATE
+> Task :core-telecom:clean
+> Task :core-security:preBuild UP-TO-DATE
+> Task :core-security:preDebugBuild UP-TO-DATE
+> Task :core-protocol:clean
+> Task :core-protocol:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-protocol:protobufDummy UP-TO-DATE
+> Task :core-data:clean
+> Task :core-data:preBuild UP-TO-DATE
+> Task :core-data:preDebugBuild UP-TO-DATE
+> Task :core-security:writeDebugAarMetadata
+> Task :core-data:writeDebugAarMetadata
+> Task :core-telecom:preBuild UP-TO-DATE
+> Task :core-telecom:preDebugBuild UP-TO-DATE
+> Task :core-messaging:writeDebugAarMetadata
+> Task :core-telecom:writeDebugAarMetadata
+> Task :core-messaging:processDebugNavigationResources FROM-CACHE
+> Task :core-data:processDebugNavigationResources FROM-CACHE
+> Task :core-security:processDebugNavigationResources FROM-CACHE
+> Task :core-data:generateDebugResValues FROM-CACHE
+> Task :core-telecom:processDebugNavigationResources FROM-CACHE
+> Task :core-messaging:generateDebugResValues FROM-CACHE
+> Task :core-security:generateDebugResValues FROM-CACHE
+> Task :core-data:generateDebugResources FROM-CACHE
+> Task :core-messaging:generateDebugResources FROM-CACHE
+> Task :core-security:generateDebugResources FROM-CACHE
+> Task :core-compatibility:clean
+> Task :core-compatibility:preBuild UP-TO-DATE
+> Task :core-compatibility:preDebugBuild UP-TO-DATE
+> Task :core-compatibility:writeDebugAarMetadata
+> Task :core-data:packageDebugResources FROM-CACHE
+> Task :core-compatibility:processDebugNavigationResources FROM-CACHE
+> Task :core-compatibility:generateDebugResValues FROM-CACHE
+> Task :core-security:packageDebugResources FROM-CACHE
+> Task :core-telecom:generateDebugResValues FROM-CACHE
+> Task :core-messaging:packageDebugResources FROM-CACHE
+> Task :core-compatibility:generateDebugResources FROM-CACHE
+> Task :core-data:extractDeepLinksDebug FROM-CACHE
+> Task :core-telecom:generateDebugResources FROM-CACHE
+> Task :core-messaging:extractDeepLinksDebug FROM-CACHE
+> Task :core-compatibility:packageDebugResources FROM-CACHE
+> Task :core-data:processDebugManifest FROM-CACHE
+> Task :core-compatibility:extractDeepLinksDebug FROM-CACHE
+> Task :core-security:extractDeepLinksDebug FROM-CACHE
+> Task :core-telecom:packageDebugResources FROM-CACHE
+> Task :core-messaging:processDebugManifest FROM-CACHE
+> Task :core-telecom:extractDeepLinksDebug FROM-CACHE
+> Task :core-compatibility:processDebugManifest FROM-CACHE
+> Task :core-data:compileDebugLibraryResources FROM-CACHE
+> Task :core-compatibility:compileDebugLibraryResources FROM-CACHE
+> Task :core-security:processDebugManifest FROM-CACHE
+> Task :core-messaging:compileDebugLibraryResources FROM-CACHE
+> Task :core-compatibility:parseDebugLocalResources FROM-CACHE
+> Task :core-telecom:processDebugManifest FROM-CACHE
+> Task :core-data:parseDebugLocalResources FROM-CACHE
+> Task :core-security:compileDebugLibraryResources FROM-CACHE
+> Task :core-compatibility:generateDebugRFile FROM-CACHE
+> Task :core-messaging:parseDebugLocalResources FROM-CACHE
+> Task :core-telecom:compileDebugLibraryResources FROM-CACHE
+> Task :core-security:parseDebugLocalResources FROM-CACHE
+> Task :core-data:generateDebugRFile FROM-CACHE
+> Task :core-compatibility:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-telecom:parseDebugLocalResources FROM-CACHE
+> Task :core-messaging:generateDebugRFile FROM-CACHE
+> Task :core-data:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-security:generateDebugRFile FROM-CACHE
+> Task :core-messaging:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-telecom:generateDebugRFile FROM-CACHE
+> Task :core-security:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-messaging:javaPreCompileDebug FROM-CACHE
+> Task :core-telecom:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-telecom:javaPreCompileDebug FROM-CACHE
+> Task :core-messaging:mergeDebugShaders
+> Task :core-messaging:compileDebugShaders NO-SOURCE
+> Task :core-messaging:generateDebugAssets UP-TO-DATE
+> Task :core-messaging:mergeDebugAssets
+> Task :core-telecom:mergeDebugShaders
+> Task :core-telecom:compileDebugShaders NO-SOURCE
+> Task :core-telecom:generateDebugAssets UP-TO-DATE
+> Task :core-telecom:mergeDebugAssets
+> Task :core-messaging:mergeDebugJniLibFolders
+> Task :core-messaging:mergeDebugNativeLibs NO-SOURCE
+> Task :core-transport:clean
+> Task :core-transport:preBuild UP-TO-DATE
+> Task :core-transport:preDebugBuild UP-TO-DATE
+> Task :core-messaging:copyDebugJniLibsProjectOnly
+> Task :core-transport:writeDebugAarMetadata
+> Task :core-transport:processDebugNavigationResources FROM-CACHE
+> Task :core-telecom:mergeDebugJniLibFolders
+> Task :core-telecom:mergeDebugNativeLibs NO-SOURCE
+> Task :core-telecom:copyDebugJniLibsProjectOnly
+> Task :core-transport:generateDebugResValues FROM-CACHE
+> Task :core-audio:clean
+> Task :core-audio:preBuild UP-TO-DATE
+> Task :core-audio:preDebugBuild UP-TO-DATE
+> Task :core-audio:writeDebugAarMetadata
+> Task :core-audio:processDebugNavigationResources FROM-CACHE
+> Task :core-audio:generateDebugResValues FROM-CACHE
+> Task :core-transport:generateDebugResources FROM-CACHE
+> Task :core-audio:generateDebugResources FROM-CACHE
+> Task :core-messaging:checkDebugAarMetadata
+> Task :core-messaging:stripDebugDebugSymbols NO-SOURCE
+> Task :core-messaging:copyDebugJniLibsProjectAndLocalJars
+> Task :core-messaging:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-messaging:prepareDebugArtProfile UP-TO-DATE
+> Task :core-transport:packageDebugResources FROM-CACHE
+> Task :core-messaging:prepareLintJarForPublish UP-TO-DATE
+> Task :core-transport:extractDeepLinksDebug FROM-CACHE
+> Task :core-protocol:extractIncludeProto
+> Task :core-audio:packageDebugResources FROM-CACHE
+> Task :core-protocol:extractProto
+> Task :core-audio:extractDeepLinksDebug FROM-CACHE
+> Task :core-telecom:checkDebugAarMetadata
+> Task :core-transport:compileDebugLibraryResources FROM-CACHE
+> Task :core-audio:processDebugManifest FROM-CACHE
+> Task :core-data:kspDebugKotlin FROM-CACHE
+> Task :core-transport:parseDebugLocalResources FROM-CACHE
+> Task :core-audio:compileDebugLibraryResources FROM-CACHE
+> Task :core-security:compileDebugKotlin FROM-CACHE
+> Task :core-compatibility:compileDebugKotlin FROM-CACHE
+> Task :core-protocol:generateProto FROM-CACHE
+> Task :core-transport:processDebugManifest
+> Task :core-telecom:stripDebugDebugSymbols NO-SOURCE
+> Task :core-security:javaPreCompileDebug FROM-CACHE
+> Task :core-audio:parseDebugLocalResources FROM-CACHE
+> Task :core-compatibility:javaPreCompileDebug FROM-CACHE
+> Task :core-telecom:copyDebugJniLibsProjectAndLocalJars
+> Task :core-security:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-compatibility:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-telecom:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-transport:generateDebugRFile FROM-CACHE
+> Task :core-transport:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-telecom:prepareDebugArtProfile UP-TO-DATE
+> Task :core-telecom:prepareLintJarForPublish UP-TO-DATE
+> Task :core-audio:generateDebugRFile FROM-CACHE
+> Task :core-audio:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-transport:javaPreCompileDebug FROM-CACHE
+> Task :core-compatibility:mergeDebugShaders
+> Task :core-compatibility:compileDebugShaders NO-SOURCE
+> Task :core-compatibility:generateDebugAssets UP-TO-DATE
+> Task :core-security:bundleLibCompileToJarDebug
+> Task :core-audio:javaPreCompileDebug FROM-CACHE
+> Task :core-compatibility:bundleLibCompileToJarDebug
+> Task :core-messaging:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-security:mergeDebugShaders
+> Task :core-security:compileDebugShaders NO-SOURCE
+> Task :core-security:generateDebugAssets UP-TO-DATE
+> Task :core-compatibility:mergeDebugAssets
+> Task :core-audio:mergeDebugShaders
+> Task :core-transport:mergeDebugShaders
+> Task :core-transport:compileDebugShaders NO-SOURCE
+> Task :core-transport:generateDebugAssets UP-TO-DATE
+> Task :core-security:mergeDebugAssets
+> Task :core-compatibility:bundleLibRuntimeToJarDebug
+> Task :core-transport:mergeDebugAssets
+> Task :core-security:bundleLibRuntimeToJarDebug
+> Task :core-messaging:generateDebugUnitTestStubRFile FROM-CACHE
+> Task :core-compatibility:processDebugJavaRes
+> Task :core-security:processDebugJavaRes
+> Task :core-transport:mergeDebugJniLibFolders
+> Task :core-transport:mergeDebugNativeLibs NO-SOURCE
+> Task :core-messaging:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-transport:copyDebugJniLibsProjectOnly
+> Task :core-security:bundleLibRuntimeToDirDebug
+> Task :core-compatibility:mergeDebugJniLibFolders
+> Task :core-compatibility:mergeDebugNativeLibs NO-SOURCE
+> Task :core-security:mergeDebugJniLibFolders
+> Task :core-compatibility:copyDebugJniLibsProjectOnly
+> Task :core-security:mergeDebugNativeLibs NO-SOURCE
+> Task :core-security:copyDebugJniLibsProjectOnly
+> Task :core-compatibility:bundleLibRuntimeToDirDebug
+> Task :core-telecom:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-compatibility:checkDebugAarMetadata
+> Task :core-security:checkDebugAarMetadata
+> Task :core-compatibility:stripDebugDebugSymbols NO-SOURCE
+> Task :core-telecom:generateDebugUnitTestStubRFile FROM-CACHE
+> Task :core-security:stripDebugDebugSymbols NO-SOURCE
+> Task :core-compatibility:copyDebugJniLibsProjectAndLocalJars
+> Task :core-security:copyDebugJniLibsProjectAndLocalJars
+> Task :core-telecom:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-messaging:writeDebugLintModelMetadata
+> Task :core-telecom:writeDebugLintModelMetadata
+> Task :core-security:extractDebugAnnotations FROM-CACHE
+> Task :core-transport:stripDebugDebugSymbols NO-SOURCE
+> Task :core-security:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-compatibility:extractDebugAnnotations FROM-CACHE
+> Task :core-transport:checkDebugAarMetadata
+> Task :core-security:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-transport:copyDebugJniLibsProjectAndLocalJars
+> Task :core-transport:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-compatibility:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-security:mergeDebugConsumerProguardFiles
+> Task :core-transport:prepareDebugArtProfile UP-TO-DATE
+> Task :core-compatibility:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-security:prepareDebugArtProfile UP-TO-DATE
+> Task :core-transport:prepareLintJarForPublish UP-TO-DATE
+> Task :core-transport:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-security:prepareLintJarForPublish UP-TO-DATE
+> Task :core-compatibility:mergeDebugConsumerProguardFiles
+> Task :core-compatibility:prepareDebugArtProfile UP-TO-DATE
+> Task :core-compatibility:prepareLintJarForPublish UP-TO-DATE
+> Task :core-messaging:extractProguardFiles
+> Task :core-security:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-security:mergeDebugJavaResource
+> Task :core-compatibility:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-compatibility:mergeDebugJavaResource
+> Task :core-security:generateDebugUnitTestStubRFile FROM-CACHE
+> Task :core-transport:generateDebugUnitTestStubRFile FROM-CACHE
+> Task :core-security:syncDebugLibJars FROM-CACHE
+> Task :core-telecom:extractProguardFiles
+> Task :core-messaging:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-transport:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-messaging:generateDebugAndroidTestResValues FROM-CACHE
+> Task :core-telecom:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-compatibility:generateDebugUnitTestStubRFile FROM-CACHE
+> Task :core-telecom:generateDebugAndroidTestResValues FROM-CACHE
+> Task :core-security:bundleDebugAar
+> Task :core-security:assembleDebug
+> Task :core-transport:writeDebugLintModelMetadata
+> Task :core-data:compileDebugKotlin FROM-CACHE
+> Task :core-protocol:compileKotlin FROM-CACHE
+> Task :core-data:javaPreCompileDebug FROM-CACHE
+> Task :core-data:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-transport:extractProguardFiles
+> Task :core-transport:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-data:mergeDebugShaders
+> Task :core-data:compileDebugShaders NO-SOURCE
+> Task :core-data:generateDebugAssets UP-TO-DATE
+> Task :core-compatibility:syncDebugLibJars FROM-CACHE
+> Task :core-transport:generateDebugAndroidTestResValues FROM-CACHE
+> Task :core-data:bundleLibCompileToJarDebug
+> Task :core-data:mergeDebugAssets
+> Task :core-compatibility:bundleDebugAar
+> Task :core-compatibility:assembleDebug
+> Task :core-data:bundleLibRuntimeToJarDebug
+> Task :core-data:processDebugJavaRes
+> Task :core-data:mergeDebugJniLibFolders
+> Task :core-data:mergeDebugNativeLibs NO-SOURCE
+> Task :core-data:copyDebugJniLibsProjectOnly
+> Task :core-audio:compileDebugKotlin FROM-CACHE
+> Task :core-security:compileDebugUnitTestKotlin FROM-CACHE
+> Task :core-data:stripDebugDebugSymbols NO-SOURCE
+> Task :core-data:checkDebugAarMetadata
+> Task :core-audio:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-data:copyDebugJniLibsProjectAndLocalJars
+> Task :core-security:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-security:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-security:processDebugUnitTestJavaRes
+> Task :core-data:extractDebugAnnotations FROM-CACHE
+> Task :core-audio:compileDebugShaders NO-SOURCE
+> Task :core-audio:generateDebugAssets UP-TO-DATE
+> Task :core-data:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-data:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-data:mergeDebugConsumerProguardFiles
+> Task :core-data:prepareDebugArtProfile UP-TO-DATE
+> Task :core-audio:mergeDebugAssets
+> Task :core-data:prepareLintJarForPublish UP-TO-DATE
+> Task :core-data:bundleLibRuntimeToDirDebug
+> Task :core-audio:bundleLibCompileToJarDebug
+> Task :core-data:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-audio:processDebugJavaRes
+> Task :core-audio:bundleLibRuntimeToJarDebug
+> Task :core-data:mergeDebugJavaResource
+> Task :core-data:generateDebugUnitTestStubRFile FROM-CACHE
+> Task :core-data:syncDebugLibJars FROM-CACHE
+> Task :core-data:bundleDebugAar
+> Task :core-data:assembleDebug
+> Task :core-compatibility:compileDebugUnitTestKotlin FROM-CACHE
+> Task :core-data:kspDebugUnitTestKotlin NO-SOURCE
+> Task :core-compatibility:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-security:testDebugUnitTest FROM-CACHE
+> Task :core-audio:bundleLibRuntimeToDirDebug
+> Task :core-data:compileDebugUnitTestKotlin NO-SOURCE
+> Task :core-compatibility:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-data:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-data:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-data:processDebugUnitTestJavaRes NO-SOURCE
+> Task :core-data:testDebugUnitTest NO-SOURCE
+> Task :core-security:bundleDebugLocalLintAar
+> Task :core-compatibility:processDebugUnitTestJavaRes
+> Task :core-security:createFullJarDebug
+> Task :core-security:writeDebugLintModelMetadata
+> Task :core-security:extractProguardFiles
+> Task :core-protocol:compileJava FROM-CACHE
+> Task :core-compatibility:testDebugUnitTest FROM-CACHE
+> Task :core-protocol:processResources
+> Task :core-data:bundleDebugLocalLintAar
+> Task :core-protocol:classes
+> Task :core-audio:configureCMakeDebug[arm64-v8a]
+> Task :core-compatibility:bundleDebugLocalLintAar
+> Task :core-data:createFullJarDebug
+> Task :core-data:writeDebugLintModelMetadata
+> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-data:extractProguardFiles
+> Task :app:generateDebugBuildConfig FROM-CACHE
+> Task :core-security:generateDebugLintModel
+> Task :core-compatibility:createFullJarDebug
+> Task :core-compatibility:writeDebugLintModelMetadata
+> Task :core-security:lintAnalyzeDebug FROM-CACHE
+> Task :core-security:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-compatibility:extractProguardFiles
+> Task :core-security:generateDebugAndroidTestResValues FROM-CACHE
+> Task :core-data:generateDebugLintModel
+> Task :core-compatibility:generateDebugLintModel
+> Task :core-data:lintAnalyzeDebug FROM-CACHE
+> Task :core-data:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-data:generateDebugAndroidTestResValues FROM-CACHE
+> Task :core-security:generateDebugAndroidTestLintModel
+> Task :core-compatibility:lintAnalyzeDebug FROM-CACHE
+> Task :core-compatibility:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-security:generateDebugUnitTestLintModel
+> Task :core-compatibility:generateDebugAndroidTestResValues FROM-CACHE
+> Task :core-security:lintAnalyzeDebugAndroidTest FROM-CACHE
+> Task :core-data:generateDebugAndroidTestLintModel
+> Task :core-security:lintAnalyzeDebugUnitTest FROM-CACHE
+> Task :core-security:generateDebugLintReportModel
+> Task :core-compatibility:generateDebugAndroidTestLintModel
+> Task :core-protocol:jar
+> Task :core-compatibility:generateDebugUnitTestLintModel
+> Task :core-data:generateDebugUnitTestLintModel
+> Task :core-compatibility:lintAnalyzeDebugAndroidTest FROM-CACHE
+> Task :core-data:lintAnalyzeDebugAndroidTest FROM-CACHE
+> Task :core-data:lintAnalyzeDebugUnitTest FROM-CACHE
+> Task :core-compatibility:lintAnalyzeDebugUnitTest FROM-CACHE
+> Task :core-compatibility:generateDebugLintReportModel
+> Task :core-messaging:compileDebugKotlin FROM-CACHE
+> Task :app:processDebugNavigationResources FROM-CACHE
+> Task :app:compileDebugNavigationResources FROM-CACHE
+> Task :app:generateDebugResValues FROM-CACHE
+> Task :app:checkDebugAarMetadata
+> Task :core-telecom:compileDebugKotlin FROM-CACHE
+> Task :core-messaging:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-telecom:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-telecom:bundleLibCompileToJarDebug
+> Task :core-messaging:bundleLibCompileToJarDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources FROM-CACHE
+> Task :core-telecom:bundleLibRuntimeToJarDebug
+> Task :core-messaging:bundleLibRuntimeToJarDebug
+> Task :core-messaging:processDebugJavaRes
+> Task :core-data:generateDebugLintReportModel
+> Task :core-telecom:processDebugJavaRes
+> Task :core-telecom:bundleLibRuntimeToDirDebug
+> Task :core-messaging:bundleLibRuntimeToDirDebug
+> Task :core-messaging:extractDebugAnnotations FROM-CACHE
+> Task :core-transport:compileDebugKotlin FROM-CACHE
+> Task :core-transport:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-protocol:extractIncludeTestProto
+> Task :core-messaging:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-protocol:extractTestProto
+> Task :core-messaging:mergeDebugConsumerProguardFiles
+> Task :core-transport:bundleLibCompileToJarDebug
+> Task :core-transport:bundleLibRuntimeToJarDebug
+> Task :core-protocol:generateTestProto NO-SOURCE
+> Task :core-transport:processDebugJavaRes
+> Task :core-messaging:mergeDebugJavaResource
+
+> Task :core-compatibility:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-compatibility/build/reports/lint-results-debug.html
+
+> Task :core-compatibility:lintDebug
+> Task :core-telecom:extractDebugAnnotations FROM-CACHE
+> Task :core-telecom:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-transport:extractDebugAnnotations FROM-CACHE
+> Task :core-transport:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-transport:mergeDebugConsumerProguardFiles
+> Task :core-transport:bundleLibRuntimeToDirDebug
+> Task :core-telecom:mergeDebugConsumerProguardFiles
+> Task :core-transport:mergeDebugJavaResource
+> Task :core-transport:syncDebugLibJars FROM-CACHE
+> Task :core-telecom:mergeDebugJavaResource
+> Task :core-telecom:syncDebugLibJars FROM-CACHE
+> Task :core-transport:bundleDebugAar
+> Task :core-transport:assembleDebug
+
+> Task :core-data:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-data/build/reports/lint-results-debug.html
+
+> Task :core-telecom:bundleDebugAar
+> Task :core-telecom:assembleDebug
+> Task :core-data:lintDebug
+> Task :core-messaging:compileDebugUnitTestKotlin FROM-CACHE
+> Task :core-protocol:compileTestKotlin FROM-CACHE
+> Task :core-protocol:compileTestJava NO-SOURCE
+
+> Task :core-security:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-security/build/reports/lint-results-debug.html
+
+> Task :core-protocol:processTestResources NO-SOURCE
+> Task :core-protocol:testClasses UP-TO-DATE
+> Task :core-security:lintDebug
+> Task :core-messaging:syncDebugLibJars FROM-CACHE
+> Task :core-protocol:test FROM-CACHE
+> Task :core-messaging:bundleDebugAar
+> Task :core-transport:compileDebugUnitTestKotlin FROM-CACHE
+> Task :core-messaging:assembleDebug
+> Task :core-messaging:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-transport:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-transport:processDebugUnitTestJavaRes
+> Task :core-telecom:compileDebugUnitTestKotlin FROM-CACHE
+> Task :core-telecom:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-messaging:processDebugUnitTestJavaRes
+> Task :core-telecom:processDebugUnitTestJavaRes
+> Task :core-transport:testDebugUnitTest FROM-CACHE
+> Task :core-transport:bundleDebugLocalLintAar
+> Task :core-messaging:testDebugUnitTest FROM-CACHE
+> Task :core-transport:createFullJarDebug
+> Task :core-messaging:bundleDebugLocalLintAar
+> Task :core-messaging:createFullJarDebug
+> Task :core-messaging:generateDebugLintModel
+> Task :core-messaging:lintAnalyzeDebug FROM-CACHE
+> Task :core-telecom:testDebugUnitTest FROM-CACHE
+> Task :core-telecom:bundleDebugLocalLintAar
+> Task :core-telecom:createFullJarDebug
+> Task :core-messaging:generateDebugAndroidTestLintModel
+> Task :core-messaging:generateDebugUnitTestLintModel
+> Task :core-messaging:lintAnalyzeDebugAndroidTest FROM-CACHE
+> Task :core-messaging:lintAnalyzeDebugUnitTest FROM-CACHE
+> Task :core-messaging:generateDebugLintReportModel
+
+> Task :core-messaging:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-messaging/build/reports/lint-results-debug.html
+
+> Task :core-messaging:lintDebug
+> Task :app:mergeDebugResources FROM-CACHE
+> Task :app:packageDebugResources FROM-CACHE
+> Task :app:parseDebugLocalResources FROM-CACHE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:javaPreCompileDebug FROM-CACHE
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets FROM-CACHE
+> Task :app:desugarDebugFileDependencies FROM-CACHE
+> Task :app:mergeDebugJniLibFolders
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:generateDebugAndroidTestResValues FROM-CACHE
+> Task :app:extractProguardFiles
+> Task :app:processDebugManifestForPackage
+> Task :app:checkDebugDuplicateClasses
+> Task :core-audio:buildCMakeDebug[arm64-v8a]
+> Task :core-audio:configureCMakeDebug[armeabi-v7a]
+> Task :app:mergeExtDexDebug FROM-CACHE
+> Task :app:mergeLibDexDebug FROM-CACHE
+> Task :app:processDebugResources
+> Task :app:kspDebugKotlin FROM-CACHE
+> Task :app:compileDebugKotlin FROM-CACHE
+> Task :app:compileDebugJavaWithJavac FROM-CACHE
+> Task :app:hiltAggregateDepsDebug FROM-CACHE
+> Task :app:hiltJavaCompileDebug FROM-CACHE
+> Task :app:transformDebugClassesWithAsm FROM-CACHE
+> Task :app:dexBuilderDebug FROM-CACHE
+> Task :app:mergeDebugGlobalSynthetics FROM-CACHE
+> Task :app:processDebugJavaRes
+> Task :app:mergeProjectDexDebug FROM-CACHE
+> Task :core-audio:buildCMakeDebug[armeabi-v7a]
+> Task :core-audio:configureCMakeDebug[x86_64]
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:kspDebugUnitTestKotlin NO-SOURCE
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:hiltAggregateDepsDebugUnitTest FROM-CACHE
+> Task :app:hiltJavaCompileDebugUnitTest NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes NO-SOURCE
+> Task :app:transformDebugUnitTestClassesWithAsm FROM-CACHE
+> Task :app:testDebugUnitTest NO-SOURCE
+> Task :core-audio:buildCMakeDebug[x86_64]
+> Task :core-audio:mergeDebugJniLibFolders
+> Task :core-audio:checkDebugAarMetadata
+> Task :core-audio:extractDebugAnnotations FROM-CACHE
+> Task :core-audio:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-audio:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-audio:mergeDebugConsumerProguardFiles
+> Task :core-audio:prepareDebugArtProfile UP-TO-DATE
+> Task :core-audio:prepareLintJarForPublish UP-TO-DATE
+> Task :core-audio:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-audio:mergeDebugJavaResource
+> Task :core-audio:generateDebugUnitTestStubRFile FROM-CACHE
+> Task :core-audio:syncDebugLibJars FROM-CACHE
+> Task :core-audio:compileDebugUnitTestKotlin FROM-CACHE
+> Task :core-audio:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-audio:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-audio:processDebugUnitTestJavaRes
+> Task :core-audio:testDebugUnitTest FROM-CACHE
+> Task :core-audio:mergeDebugNativeLibs
+> Task :core-audio:createFullJarDebug
+> Task :core-audio:writeDebugLintModelMetadata
+> Task :core-audio:extractProguardFiles
+> Task :core-audio:generateDebugLintModel
+> Task :core-telecom:generateDebugLintModel
+> Task :core-audio:lintAnalyzeDebug FROM-CACHE
+> Task :core-audio:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-transport:generateDebugLintModel
+> Task :core-audio:generateDebugAndroidTestResValues FROM-CACHE
+> Task :core-audio:generateDebugLintReportModel
+> Task :core-audio:copyDebugJniLibsProjectOnly
+> Task :core-telecom:generateDebugLintReportModel
+> Task :core-transport:generateDebugLintReportModel
+> Task :core-audio:stripDebugDebugSymbols
+> Task :core-audio:copyDebugJniLibsProjectAndLocalJars
+> Task :app:generateDebugLintReportModel
+> Task :core-audio:bundleDebugAar
+> Task :core-audio:assembleDebug
+> Task :core-audio:bundleDebugLocalLintAar
+> Task :core-telecom:lintAnalyzeDebug FROM-CACHE
+> Task :core-audio:generateDebugAndroidTestLintModel
+> Task :core-audio:generateDebugUnitTestLintModel
+> Task :core-telecom:generateDebugAndroidTestLintModel
+> Task :core-transport:generateDebugAndroidTestLintModel
+> Task :core-audio:lintAnalyzeDebugAndroidTest FROM-CACHE
+> Task :core-audio:lintAnalyzeDebugUnitTest FROM-CACHE
+> Task :core-telecom:generateDebugUnitTestLintModel
+> Task :core-transport:generateDebugUnitTestLintModel
+> Task :app:generateDebugAndroidTestLintModel
+> Task :core-telecom:lintAnalyzeDebugAndroidTest FROM-CACHE
+> Task :core-telecom:lintAnalyzeDebugUnitTest FROM-CACHE
+> Task :app:generateDebugUnitTestLintModel
+
+> Task :core-audio:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-audio/build/reports/lint-results-debug.html
+
+> Task :core-audio:lintDebug
+> Task :app:mergeDebugNativeLibs
+
+> Task :core-telecom:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-telecom/build/reports/lint-results-debug.html
+
+> Task :core-telecom:lintDebug
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libc++_shared.so, libdatastore_shared_counter.so, libjingle_peerconnection_so.so, liboboe.so, librava_audio_engine.so. Run with --info option to learn more.
+
+> Task :core-transport:lintAnalyzeDebugAndroidTest
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :core-transport:lintAnalyzeDebugUnitTest
+> Task :app:mergeDebugJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :core-transport:lintAnalyzeDebug
+
+> Task :core-transport:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-transport/build/reports/lint-results-debug.html
+
+> Task :core-transport:lintDebug
+> Task :app:lintAnalyzeDebug
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/app/build/reports/lint-results-debug.html
+
+> Task :app:lintDebug
+
+BUILD SUCCESSFUL in 38s
+437 actionable tasks: 234 executed, 174 from cache, 29 up-to-date

@@ -1,0 +1,244 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :core-protocol:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-protocol:protobufDummy UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :core-audio:preBuild UP-TO-DATE
+> Task :core-audio:preDebugBuild UP-TO-DATE
+> Task :core-audio:writeDebugAarMetadata UP-TO-DATE
+> Task :core-compatibility:preBuild UP-TO-DATE
+> Task :core-compatibility:preDebugBuild UP-TO-DATE
+> Task :core-compatibility:writeDebugAarMetadata UP-TO-DATE
+> Task :core-data:preBuild UP-TO-DATE
+> Task :core-data:preDebugBuild UP-TO-DATE
+> Task :core-data:writeDebugAarMetadata UP-TO-DATE
+> Task :core-messaging:preBuild UP-TO-DATE
+> Task :core-messaging:preDebugBuild UP-TO-DATE
+> Task :core-messaging:writeDebugAarMetadata UP-TO-DATE
+> Task :core-security:preBuild UP-TO-DATE
+> Task :core-security:preDebugBuild UP-TO-DATE
+> Task :core-security:writeDebugAarMetadata UP-TO-DATE
+> Task :core-telecom:preBuild UP-TO-DATE
+> Task :core-telecom:preDebugBuild UP-TO-DATE
+> Task :core-telecom:writeDebugAarMetadata UP-TO-DATE
+> Task :core-transport:preBuild UP-TO-DATE
+> Task :core-transport:preDebugBuild UP-TO-DATE
+> Task :core-transport:writeDebugAarMetadata UP-TO-DATE
+> Task :core-protocol:extractIncludeProto UP-TO-DATE
+> Task :core-protocol:extractProto UP-TO-DATE
+> Task :core-protocol:generateProto UP-TO-DATE
+> Task :core-protocol:compileKotlin UP-TO-DATE
+> Task :core-protocol:compileJava UP-TO-DATE
+> Task :core-protocol:processResources UP-TO-DATE
+> Task :core-protocol:classes UP-TO-DATE
+> Task :core-protocol:jar UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :core-audio:processDebugNavigationResources UP-TO-DATE
+> Task :core-compatibility:processDebugNavigationResources UP-TO-DATE
+> Task :core-data:processDebugNavigationResources UP-TO-DATE
+> Task :core-messaging:processDebugNavigationResources UP-TO-DATE
+> Task :core-security:processDebugNavigationResources UP-TO-DATE
+> Task :core-telecom:processDebugNavigationResources UP-TO-DATE
+> Task :core-transport:processDebugNavigationResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :core-audio:generateDebugResValues UP-TO-DATE
+> Task :core-audio:generateDebugResources UP-TO-DATE
+> Task :core-audio:packageDebugResources UP-TO-DATE
+> Task :core-compatibility:generateDebugResValues UP-TO-DATE
+> Task :core-compatibility:generateDebugResources UP-TO-DATE
+> Task :core-compatibility:packageDebugResources UP-TO-DATE
+> Task :core-data:generateDebugResValues UP-TO-DATE
+> Task :core-data:generateDebugResources UP-TO-DATE
+> Task :core-data:packageDebugResources UP-TO-DATE
+> Task :core-messaging:generateDebugResValues UP-TO-DATE
+> Task :core-messaging:generateDebugResources UP-TO-DATE
+> Task :core-messaging:packageDebugResources UP-TO-DATE
+> Task :core-security:generateDebugResValues UP-TO-DATE
+> Task :core-security:generateDebugResources UP-TO-DATE
+> Task :core-security:packageDebugResources UP-TO-DATE
+> Task :core-telecom:generateDebugResValues UP-TO-DATE
+> Task :core-telecom:generateDebugResources UP-TO-DATE
+> Task :core-telecom:packageDebugResources UP-TO-DATE
+> Task :core-transport:generateDebugResValues UP-TO-DATE
+> Task :core-transport:generateDebugResources UP-TO-DATE
+> Task :core-transport:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :core-audio:extractDeepLinksDebug UP-TO-DATE
+> Task :core-audio:processDebugManifest UP-TO-DATE
+> Task :core-compatibility:extractDeepLinksDebug UP-TO-DATE
+> Task :core-compatibility:processDebugManifest UP-TO-DATE
+> Task :core-data:extractDeepLinksDebug UP-TO-DATE
+> Task :core-data:processDebugManifest UP-TO-DATE
+> Task :core-messaging:extractDeepLinksDebug UP-TO-DATE
+> Task :core-messaging:processDebugManifest UP-TO-DATE
+> Task :core-security:extractDeepLinksDebug UP-TO-DATE
+> Task :core-security:processDebugManifest UP-TO-DATE
+> Task :core-telecom:extractDeepLinksDebug UP-TO-DATE
+> Task :core-telecom:processDebugManifest UP-TO-DATE
+> Task :core-transport:extractDeepLinksDebug UP-TO-DATE
+> Task :core-transport:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :core-audio:compileDebugLibraryResources UP-TO-DATE
+> Task :core-audio:parseDebugLocalResources UP-TO-DATE
+> Task :core-audio:generateDebugRFile UP-TO-DATE
+> Task :core-compatibility:compileDebugLibraryResources UP-TO-DATE
+> Task :core-compatibility:parseDebugLocalResources UP-TO-DATE
+> Task :core-compatibility:generateDebugRFile UP-TO-DATE
+> Task :core-data:compileDebugLibraryResources UP-TO-DATE
+> Task :core-data:parseDebugLocalResources UP-TO-DATE
+> Task :core-data:generateDebugRFile UP-TO-DATE
+> Task :core-messaging:compileDebugLibraryResources UP-TO-DATE
+> Task :core-messaging:parseDebugLocalResources UP-TO-DATE
+> Task :core-messaging:generateDebugRFile UP-TO-DATE
+> Task :core-security:compileDebugLibraryResources UP-TO-DATE
+> Task :core-security:parseDebugLocalResources UP-TO-DATE
+> Task :core-security:generateDebugRFile UP-TO-DATE
+> Task :core-telecom:compileDebugLibraryResources UP-TO-DATE
+> Task :core-telecom:parseDebugLocalResources UP-TO-DATE
+> Task :core-telecom:generateDebugRFile UP-TO-DATE
+> Task :core-transport:compileDebugLibraryResources UP-TO-DATE
+> Task :core-transport:parseDebugLocalResources UP-TO-DATE
+> Task :core-transport:generateDebugRFile UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :core-audio:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-compatibility:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-compatibility:compileDebugKotlin UP-TO-DATE
+> Task :core-compatibility:javaPreCompileDebug UP-TO-DATE
+> Task :core-compatibility:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-compatibility:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-audio:compileDebugKotlin UP-TO-DATE
+> Task :core-audio:javaPreCompileDebug UP-TO-DATE
+> Task :core-audio:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-audio:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-data:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-data:kspDebugKotlin UP-TO-DATE
+> Task :core-data:compileDebugKotlin UP-TO-DATE
+> Task :core-data:javaPreCompileDebug UP-TO-DATE
+> Task :core-data:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-data:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-messaging:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-messaging:compileDebugKotlin UP-TO-DATE
+> Task :core-messaging:javaPreCompileDebug UP-TO-DATE
+> Task :core-messaging:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-messaging:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-security:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-security:compileDebugKotlin UP-TO-DATE
+> Task :core-security:javaPreCompileDebug UP-TO-DATE
+> Task :core-security:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-security:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-telecom:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-telecom:compileDebugKotlin UP-TO-DATE
+> Task :core-telecom:javaPreCompileDebug UP-TO-DATE
+> Task :core-telecom:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-telecom:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-transport:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-transport:compileDebugKotlin UP-TO-DATE
+> Task :core-transport:javaPreCompileDebug UP-TO-DATE
+> Task :core-transport:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-transport:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :app:kspDebugKotlin UP-TO-DATE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+> Task :core-telecom:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-transport:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-messaging:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-audio:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-compatibility:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-security:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-data:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app:hiltAggregateDepsDebug UP-TO-DATE
+> Task :app:hiltJavaCompileDebug UP-TO-DATE
+> Task :app:transformDebugClassesWithAsm UP-TO-DATE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:kspDebugUnitTestKotlin NO-SOURCE
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:hiltAggregateDepsDebugUnitTest
+> Task :app:hiltJavaCompileDebugUnitTest NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes NO-SOURCE
+> Task :core-protocol:extractIncludeTestProto
+> Task :core-protocol:extractTestProto
+> Task :core-protocol:generateTestProto NO-SOURCE
+> Task :app:transformDebugUnitTestClassesWithAsm
+> Task :core-audio:processDebugJavaRes UP-TO-DATE
+> Task :core-compatibility:processDebugJavaRes UP-TO-DATE
+> Task :core-data:processDebugJavaRes UP-TO-DATE
+> Task :core-messaging:processDebugJavaRes UP-TO-DATE
+> Task :core-security:processDebugJavaRes UP-TO-DATE
+> Task :core-telecom:processDebugJavaRes UP-TO-DATE
+> Task :core-transport:processDebugJavaRes UP-TO-DATE
+> Task :app:testDebugUnitTest NO-SOURCE
+> Task :core-audio:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-audio:generateDebugUnitTestStubRFile
+> Task :core-protocol:processTestResources NO-SOURCE
+> Task :core-audio:compileDebugUnitTestKotlin
+> Task :core-audio:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-audio:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-audio:processDebugUnitTestJavaRes
+> Task :core-protocol:compileTestKotlin
+> Task :core-protocol:compileTestJava NO-SOURCE
+> Task :core-protocol:testClasses UP-TO-DATE
+> Task :core-protocol:test
+> Task :core-compatibility:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-compatibility:generateDebugUnitTestStubRFile
+> Task :core-compatibility:compileDebugUnitTestKotlin
+> Task :core-compatibility:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-compatibility:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-compatibility:processDebugUnitTestJavaRes
+> Task :core-compatibility:testDebugUnitTest
+> Task :core-audio:testDebugUnitTest
+> Task :core-data:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-messaging:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-messaging:generateDebugUnitTestStubRFile
+> Task :core-messaging:compileDebugUnitTestKotlin
+> Task :core-messaging:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-messaging:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-messaging:processDebugUnitTestJavaRes
+> Task :core-messaging:testDebugUnitTest
+> Task :core-security:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-security:generateDebugUnitTestStubRFile
+> Task :core-data:generateDebugUnitTestStubRFile
+> Task :core-data:kspDebugUnitTestKotlin NO-SOURCE
+> Task :core-data:compileDebugUnitTestKotlin NO-SOURCE
+> Task :core-data:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-data:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-data:processDebugUnitTestJavaRes NO-SOURCE
+> Task :core-data:testDebugUnitTest NO-SOURCE
+> Task :core-security:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-telecom:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-telecom:generateDebugUnitTestStubRFile
+> Task :core-security:compileDebugUnitTestKotlin
+> Task :core-security:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-security:processDebugUnitTestJavaRes
+> Task :core-telecom:compileDebugUnitTestKotlin
+> Task :core-telecom:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-telecom:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-telecom:processDebugUnitTestJavaRes
+> Task :core-security:testDebugUnitTest
+> Task :core-transport:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-transport:generateDebugUnitTestStubRFile
+> Task :core-transport:compileDebugUnitTestKotlin
+> Task :core-transport:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core-transport:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-transport:processDebugUnitTestJavaRes
+> Task :core-telecom:testDebugUnitTest
+> Task :core-transport:testDebugUnitTest
+
+BUILD SUCCESSFUL in 15s
+178 actionable tasks: 33 executed, 8 from cache, 137 up-to-date

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">راوا</string>
+    <string name="notif_channel_gateway">سرویس درگاه راوا</string>
+    <string name="notif_channel_gateway_desc">وضعیت اتصال زنده درگاه سیم‌کارت به آیفون جفت‌شده را نمایش می‌دهد.</string>
+    <string name="notif_title_connected">راوا فعال — متصل به آیفون</string>
+    <string name="notif_title_standby">راوا آماده — در انتظار اتصال آیفون</string>
+    <string name="notif_body_template">مسیر اتصال: %1$s • صدا: %2$s</string>
+</resources>

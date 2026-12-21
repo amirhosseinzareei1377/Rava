@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "config_version": "2026.12.21-baseline.1",
+  "published_at_utc": "2026-12-21T00:00:00Z",
+  "signature_algorithm": "Ed25519",
+  "signature_base64": "UNSIGNED_BASELINE_EMBEDDED_IN_APK",
+  "policy": {
+    "allow_remote_code_execution": false,
+    "allow_acoustic_speaker_mic_fallback": false,
+    "allow_ble_only_voice_without_benchmark": false,
+    "infer_full_compatibility_from_model_name": false
+  },
+  "default_classification_rules": {
+    "when_audio_provider_verified_and_dialer_role_granted": "FULLY_SUPPORTED",
+    "when_dialer_role_granted_and_no_audio_provider": "CALL_CONTROL_ONLY",
+    "when_only_sms_permissions_granted": "MESSAGING_ONLY",
+    "when_hardware_bridge_detected_not_routed": "REQUIRES_SETUP",
+    "when_min_sdk_below_30": "UNSUPPORTED"
+  },
+  "oem_profiles": [
+    {
+      "manufacturer": "samsung",
+      "display_name": "Samsung Galaxy",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE", "SYSTEM_TELEPHONY_PRIVILEGED"],
+      "battery_restriction_risk": "HIGH",
+      "battery_guidance_key": "oem_guide_samsung",
+      "notes": "One UI puts background services into Deep Sleep unless exempted in Device Care > Battery > Background usage limits."
+    },
+    {
+      "manufacturer": "xiaomi",
+      "display_name": "Xiaomi / Redmi / POCO",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE", "SYSTEM_TELEPHONY_PRIVILEGED"],
+      "battery_restriction_risk": "VERY_HIGH",
+      "battery_guidance_key": "oem_guide_xiaomi",
+      "notes": "HyperOS / MIUI requires Autostart enabled, No Restrictions battery policy, and locking RAVA in Recents."
+    },
+    {
+      "manufacturer": "google",
+      "display_name": "Google Pixel",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE", "SYSTEM_TELEPHONY_PRIVILEGED"],
+      "battery_restriction_risk": "LOW",
+      "battery_guidance_key": "oem_guide_pixel",
+      "notes": "Strict AOSP Telecom & AudioPolicy enforcement; clean USB UAC and Bluetooth HFP CallEndpoint routing."
+    },
+    {
+      "manufacturer": "oneplus",
+      "display_name": "OnePlus",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE"],
+      "battery_restriction_risk": "HIGH",
+      "battery_guidance_key": "oem_guide_oplus",
+      "notes": "OxygenOS requires Allow background activity and Allow auto-launch."
+    },
+    {
+      "manufacturer": "oppo",
+      "display_name": "OPPO",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE"],
+      "battery_restriction_risk": "HIGH",
+      "battery_guidance_key": "oem_guide_oplus",
+      "notes": "ColorOS aggressive app freezing requires explicit background exemption."
+    },
+    {
+      "manufacturer": "realme",
+      "display_name": "Realme",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE"],
+      "battery_restriction_risk": "HIGH",
+      "battery_guidance_key": "oem_guide_oplus",
+      "notes": "Realme UI shares ColorOS background management policies."
+    },
+    {
+      "manufacturer": "vivo",
+      "display_name": "Vivo",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE"],
+      "battery_restriction_risk": "HIGH",
+      "battery_guidance_key": "oem_guide_vivo",
+      "notes": "FuntouchOS / OriginOS requires High background power consumption allowance."
+    },
+    {
+      "manufacturer": "honor",
+      "display_name": "Honor",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE"],
+      "battery_restriction_risk": "VERY_HIGH",
+      "battery_guidance_key": "oem_guide_honor_huawei",
+      "notes": "MagicOS requires manual App Launch management (Auto-launch, Secondary launch, Run in background)."
+    },
+    {
+      "manufacturer": "huawei",
+      "display_name": "Huawei",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE"],
+      "battery_restriction_risk": "VERY_HIGH",
+      "battery_guidance_key": "oem_guide_honor_huawei",
+      "notes": "EMUI/HarmonyOS Android layer; GMS-free push uses direct local Wi-Fi/BLE or WebSocket heartbeat."
+    },
+    {
+      "manufacturer": "motorola",
+      "display_name": "Motorola",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE"],
+      "battery_restriction_risk": "LOW",
+      "battery_guidance_key": "oem_guide_generic",
+      "notes": "Near-stock Android background behavior."
+    },
+    {
+      "manufacturer": "nothing",
+      "display_name": "Nothing",
+      "min_android_sdk": 30,
+      "stock_direct_cellular_audio": false,
+      "supported_authorized_bridges": ["USB_AUDIO_BRIDGE", "BLUETOOTH_HFP_BRIDGE"],
+      "battery_restriction_risk": "LOW",
+      "battery_guidance_key": "oem_guide_generic",
+      "notes": "Near-stock Android background behavior."
+    }
+  ],
+  "chipset_families": [
+    "Qualcomm Snapdragon",
+    "Samsung Exynos",
+    "MediaTek Dimensity",
+    "MediaTek Helio",
+    "Google Tensor",
+    "Unisoc",
+    "HiSilicon Kirin"
+  ]
+}

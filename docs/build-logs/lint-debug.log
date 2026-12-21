@@ -1,0 +1,587 @@
+> Task :core-telecom:preBuild UP-TO-DATE
+> Task :core-transport:preBuild UP-TO-DATE
+> Task :core-compatibility:preBuild UP-TO-DATE
+> Task :core-messaging:preBuild UP-TO-DATE
+> Task :core-security:preBuild UP-TO-DATE
+> Task :core-data:preBuild UP-TO-DATE
+> Task :core-audio:preBuild UP-TO-DATE
+> Task :core-audio:preDebugBuild UP-TO-DATE
+> Task :core-telecom:preDebugBuild UP-TO-DATE
+> Task :core-data:preDebugBuild UP-TO-DATE
+> Task :core-protocol:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-protocol:protobufDummy UP-TO-DATE
+> Task :core-security:preDebugBuild UP-TO-DATE
+> Task :core-messaging:preDebugBuild UP-TO-DATE
+> Task :core-transport:preDebugBuild UP-TO-DATE
+> Task :core-compatibility:preDebugBuild UP-TO-DATE
+> Task :core-telecom:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-transport:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-transport:mergeDebugNativeLibs NO-SOURCE
+> Task :core-telecom:mergeDebugNativeLibs NO-SOURCE
+> Task :core-transport:stripDebugDebugSymbols NO-SOURCE
+> Task :core-telecom:stripDebugDebugSymbols NO-SOURCE
+> Task :core-transport:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core-transport:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-telecom:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core-telecom:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-transport:generateDebugResValues UP-TO-DATE
+> Task :core-telecom:generateDebugResValues UP-TO-DATE
+> Task :core-transport:generateDebugResources UP-TO-DATE
+> Task :core-telecom:generateDebugResources UP-TO-DATE
+> Task :core-transport:packageDebugResources UP-TO-DATE
+> Task :core-telecom:packageDebugResources UP-TO-DATE
+> Task :core-transport:processDebugNavigationResources UP-TO-DATE
+> Task :core-telecom:processDebugNavigationResources UP-TO-DATE
+> Task :core-telecom:parseDebugLocalResources UP-TO-DATE
+> Task :core-transport:parseDebugLocalResources UP-TO-DATE
+> Task :core-transport:generateDebugRFile UP-TO-DATE
+> Task :core-telecom:generateDebugRFile UP-TO-DATE
+> Task :core-transport:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-telecom:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-telecom:mergeDebugShaders UP-TO-DATE
+> Task :core-transport:mergeDebugShaders UP-TO-DATE
+> Task :core-transport:compileDebugShaders NO-SOURCE
+> Task :core-telecom:compileDebugShaders NO-SOURCE
+> Task :core-telecom:generateDebugAssets UP-TO-DATE
+> Task :core-transport:generateDebugAssets UP-TO-DATE
+> Task :core-transport:mergeDebugAssets UP-TO-DATE
+> Task :core-telecom:mergeDebugAssets UP-TO-DATE
+> Task :core-telecom:javaPreCompileDebug UP-TO-DATE
+> Task :core-transport:javaPreCompileDebug UP-TO-DATE
+> Task :core-telecom:prepareDebugArtProfile UP-TO-DATE
+> Task :core-transport:prepareDebugArtProfile UP-TO-DATE
+> Task :core-telecom:prepareLintJarForPublish UP-TO-DATE
+> Task :core-transport:prepareLintJarForPublish UP-TO-DATE
+> Task :core-telecom:processDebugManifest UP-TO-DATE
+> Task :core-transport:processDebugManifest UP-TO-DATE
+> Task :core-telecom:writeDebugAarMetadata UP-TO-DATE
+> Task :core-transport:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :core-telecom:extractDeepLinksDebug UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :core-transport:extractDeepLinksDebug UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :core-telecom:compileDebugLibraryResources UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :core-transport:compileDebugLibraryResources UP-TO-DATE
+> Task :core-telecom:writeDebugLintModelMetadata UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :core-transport:writeDebugLintModelMetadata UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :core-telecom:extractProguardFiles UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :core-transport:extractProguardFiles UP-TO-DATE
+> Task :core-telecom:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-telecom:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :core-telecom:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-transport:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-transport:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :core-transport:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-protocol:extractIncludeProto UP-TO-DATE
+> Task :core-protocol:extractProto UP-TO-DATE
+> Task :core-protocol:generateProto UP-TO-DATE
+> Task :core-messaging:checkDebugAarMetadata UP-TO-DATE
+> Task :core-security:checkDebugAarMetadata UP-TO-DATE
+> Task :core-compatibility:checkDebugAarMetadata UP-TO-DATE
+> Task :core-security:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-compatibility:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-messaging:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-messaging:mergeDebugNativeLibs NO-SOURCE
+> Task :core-compatibility:mergeDebugNativeLibs NO-SOURCE
+> Task :core-security:mergeDebugNativeLibs NO-SOURCE
+> Task :core-compatibility:stripDebugDebugSymbols NO-SOURCE
+> Task :core-messaging:stripDebugDebugSymbols NO-SOURCE
+> Task :core-security:stripDebugDebugSymbols NO-SOURCE
+> Task :core-compatibility:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core-messaging:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core-compatibility:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-messaging:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-security:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core-compatibility:generateDebugResValues UP-TO-DATE
+> Task :core-messaging:generateDebugResValues UP-TO-DATE
+> Task :core-security:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-security:generateDebugResValues UP-TO-DATE
+> Task :core-compatibility:generateDebugResources UP-TO-DATE
+> Task :core-messaging:generateDebugResources UP-TO-DATE
+> Task :core-security:generateDebugResources UP-TO-DATE
+> Task :core-compatibility:packageDebugResources UP-TO-DATE
+> Task :core-messaging:packageDebugResources UP-TO-DATE
+> Task :core-compatibility:processDebugNavigationResources UP-TO-DATE
+> Task :core-messaging:processDebugNavigationResources UP-TO-DATE
+> Task :core-security:packageDebugResources UP-TO-DATE
+> Task :core-security:processDebugNavigationResources UP-TO-DATE
+> Task :core-messaging:parseDebugLocalResources UP-TO-DATE
+> Task :core-compatibility:parseDebugLocalResources UP-TO-DATE
+> Task :core-security:parseDebugLocalResources UP-TO-DATE
+> Task :core-messaging:generateDebugRFile UP-TO-DATE
+> Task :core-compatibility:generateDebugRFile UP-TO-DATE
+> Task :core-messaging:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-security:generateDebugRFile UP-TO-DATE
+> Task :core-messaging:mergeDebugShaders UP-TO-DATE
+> Task :core-messaging:compileDebugShaders NO-SOURCE
+> Task :core-messaging:generateDebugAssets UP-TO-DATE
+> Task :core-messaging:mergeDebugAssets UP-TO-DATE
+> Task :core-messaging:javaPreCompileDebug UP-TO-DATE
+> Task :core-messaging:prepareDebugArtProfile UP-TO-DATE
+> Task :core-messaging:prepareLintJarForPublish UP-TO-DATE
+> Task :core-messaging:processDebugManifest UP-TO-DATE
+> Task :core-messaging:writeDebugAarMetadata UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :core-protocol:compileKotlin UP-TO-DATE
+> Task :app:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :core-messaging:extractDeepLinksDebug UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-messaging:compileDebugLibraryResources UP-TO-DATE
+> Task :core-messaging:writeDebugLintModelMetadata UP-TO-DATE
+> Task :core-messaging:extractProguardFiles UP-TO-DATE
+> Task :core-protocol:compileJava UP-TO-DATE
+> Task :core-messaging:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-messaging:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :core-messaging:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-data:checkDebugAarMetadata UP-TO-DATE
+> Task :core-data:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-protocol:processResources UP-TO-DATE
+> Task :core-protocol:classes UP-TO-DATE
+> Task :core-data:mergeDebugNativeLibs NO-SOURCE
+> Task :core-data:stripDebugDebugSymbols NO-SOURCE
+> Task :core-data:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core-data:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-protocol:jar UP-TO-DATE
+> Task :core-data:generateDebugResValues UP-TO-DATE
+> Task :core-data:generateDebugResources UP-TO-DATE
+> Task :core-data:packageDebugResources UP-TO-DATE
+> Task :core-data:processDebugNavigationResources UP-TO-DATE
+> Task :core-data:parseDebugLocalResources UP-TO-DATE
+> Task :core-data:generateDebugRFile UP-TO-DATE
+> Task :core-security:compileDebugKotlin UP-TO-DATE
+> Task :core-compatibility:compileDebugKotlin UP-TO-DATE
+> Task :core-messaging:compileDebugKotlin UP-TO-DATE
+> Task :core-security:extractDebugAnnotations UP-TO-DATE
+> Task :core-messaging:extractDebugAnnotations UP-TO-DATE
+> Task :core-compatibility:extractDebugAnnotations UP-TO-DATE
+> Task :core-security:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-compatibility:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-messaging:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-security:mergeDebugShaders UP-TO-DATE
+> Task :core-compatibility:mergeDebugShaders UP-TO-DATE
+> Task :core-security:compileDebugShaders NO-SOURCE
+> Task :core-security:generateDebugAssets UP-TO-DATE
+> Task :core-compatibility:compileDebugShaders NO-SOURCE
+> Task :core-compatibility:generateDebugAssets UP-TO-DATE
+> Task :core-messaging:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-security:mergeDebugAssets UP-TO-DATE
+> Task :core-compatibility:mergeDebugAssets UP-TO-DATE
+> Task :core-messaging:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core-security:javaPreCompileDebug UP-TO-DATE
+> Task :core-compatibility:javaPreCompileDebug UP-TO-DATE
+> Task :core-security:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-compatibility:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-messaging:processDebugJavaRes UP-TO-DATE
+> Task :core-security:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-compatibility:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-messaging:mergeDebugJavaResource UP-TO-DATE
+> Task :core-security:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core-compatibility:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core-security:prepareDebugArtProfile UP-TO-DATE
+> Task :core-messaging:syncDebugLibJars UP-TO-DATE
+> Task :core-compatibility:prepareDebugArtProfile UP-TO-DATE
+> Task :core-security:prepareLintJarForPublish UP-TO-DATE
+> Task :core-compatibility:prepareLintJarForPublish UP-TO-DATE
+> Task :core-security:processDebugManifest UP-TO-DATE
+> Task :core-compatibility:processDebugManifest UP-TO-DATE
+> Task :core-messaging:bundleDebugLocalLintAar UP-TO-DATE
+> Task :core-security:processDebugJavaRes UP-TO-DATE
+> Task :core-messaging:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-compatibility:processDebugJavaRes UP-TO-DATE
+> Task :core-messaging:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-security:mergeDebugJavaResource UP-TO-DATE
+> Task :core-messaging:createFullJarDebug UP-TO-DATE
+> Task :core-compatibility:mergeDebugJavaResource UP-TO-DATE
+> Task :core-security:syncDebugLibJars UP-TO-DATE
+> Task :core-security:writeDebugAarMetadata UP-TO-DATE
+> Task :core-compatibility:syncDebugLibJars UP-TO-DATE
+> Task :core-compatibility:writeDebugAarMetadata UP-TO-DATE
+> Task :core-security:bundleDebugLocalLintAar UP-TO-DATE
+> Task :core-compatibility:bundleDebugLocalLintAar UP-TO-DATE
+> Task :core-security:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-compatibility:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-security:extractDeepLinksDebug UP-TO-DATE
+> Task :core-data:kspDebugKotlin UP-TO-DATE
+> Task :core-security:compileDebugLibraryResources UP-TO-DATE
+> Task :core-compatibility:extractDeepLinksDebug UP-TO-DATE
+> Task :core-security:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-compatibility:compileDebugLibraryResources UP-TO-DATE
+> Task :core-compatibility:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-security:createFullJarDebug UP-TO-DATE
+> Task :core-compatibility:createFullJarDebug UP-TO-DATE
+> Task :core-security:writeDebugLintModelMetadata UP-TO-DATE
+> Task :core-compatibility:writeDebugLintModelMetadata UP-TO-DATE
+> Task :core-security:extractProguardFiles UP-TO-DATE
+> Task :core-messaging:generateDebugLintModel UP-TO-DATE
+> Task :core-compatibility:extractProguardFiles UP-TO-DATE
+> Task :core-security:generateDebugLintModel UP-TO-DATE
+> Task :core-compatibility:generateDebugLintModel UP-TO-DATE
+> Task :core-data:compileDebugKotlin UP-TO-DATE
+> Task :core-security:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-data:extractDebugAnnotations UP-TO-DATE
+> Task :core-compatibility:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-compatibility:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :core-security:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :core-data:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-data:mergeDebugShaders UP-TO-DATE
+> Task :core-data:compileDebugShaders NO-SOURCE
+> Task :core-data:generateDebugAssets UP-TO-DATE
+> Task :core-data:mergeDebugAssets UP-TO-DATE
+> Task :core-data:javaPreCompileDebug UP-TO-DATE
+> Task :core-messaging:generateDebugAndroidTestLintModel UP-TO-DATE
+> Task :core-data:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-data:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-data:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core-data:prepareDebugArtProfile UP-TO-DATE
+> Task :core-data:prepareLintJarForPublish UP-TO-DATE
+> Task :core-security:generateDebugAndroidTestLintModel UP-TO-DATE
+> Task :core-security:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-compatibility:generateDebugAndroidTestLintModel UP-TO-DATE
+> Task :core-data:processDebugManifest UP-TO-DATE
+> Task :core-compatibility:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-data:processDebugJavaRes UP-TO-DATE
+> Task :core-data:mergeDebugJavaResource UP-TO-DATE
+> Task :core-data:syncDebugLibJars UP-TO-DATE
+> Task :core-data:writeDebugAarMetadata UP-TO-DATE
+> Task :core-messaging:generateDebugUnitTestLintModel UP-TO-DATE
+> Task :core-data:bundleDebugLocalLintAar UP-TO-DATE
+> Task :core-data:extractDeepLinksDebug UP-TO-DATE
+> Task :core-data:compileDebugLibraryResources UP-TO-DATE
+> Task :core-data:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-security:generateDebugUnitTestLintModel UP-TO-DATE
+> Task :core-data:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-data:createFullJarDebug UP-TO-DATE
+> Task :core-data:writeDebugLintModelMetadata UP-TO-DATE
+> Task :core-data:extractProguardFiles UP-TO-DATE
+> Task :core-compatibility:generateDebugUnitTestLintModel UP-TO-DATE
+> Task :core-data:generateDebugLintModel UP-TO-DATE
+> Task :core-data:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-data:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :core-data:generateDebugAndroidTestLintModel UP-TO-DATE
+> Task :core-data:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-data:generateDebugUnitTestLintModel UP-TO-DATE
+> Task :core-compatibility:generateDebugLintReportModel
+> Task :core-data:generateDebugLintReportModel
+> Task :core-messaging:generateDebugLintReportModel
+> Task :core-security:generateDebugLintReportModel
+> Task :core-compatibility:lintAnalyzeDebugAndroidTest
+> Task :core-messaging:lintAnalyzeDebugAndroidTest
+> Task :core-security:lintAnalyzeDebugAndroidTest
+> Task :core-audio:configureCMakeDebug[arm64-v8a]
+> Task :core-audio:checkDebugAarMetadata UP-TO-DATE
+> Task :core-compatibility:lintAnalyzeDebugUnitTest
+> Task :core-messaging:lintAnalyzeDebugUnitTest
+> Task :core-audio:buildCMakeDebug[arm64-v8a]
+> Task :core-data:lintAnalyzeDebugAndroidTest
+> Task :core-data:lintAnalyzeDebugUnitTest
+> Task :core-audio:configureCMakeDebug[armeabi-v7a]
+> Task :core-security:lintAnalyzeDebugUnitTest
+> Task :core-audio:buildCMakeDebug[armeabi-v7a]
+> Task :core-security:lintAnalyzeDebug
+> Task :core-compatibility:lintAnalyzeDebug
+
+> Task :core-security:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-security/build/reports/lint-results-debug.html
+
+> Task :core-security:lintDebug
+
+> Task :core-compatibility:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-compatibility/build/reports/lint-results-debug.html
+
+> Task :core-compatibility:lintDebug
+> Task :core-audio:configureCMakeDebug[x86_64]
+> Task :core-data:lintAnalyzeDebug
+> Task :core-audio:buildCMakeDebug[x86_64]
+> Task :core-audio:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-audio:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-audio:generateDebugResValues UP-TO-DATE
+> Task :core-audio:generateDebugResources UP-TO-DATE
+> Task :core-audio:packageDebugResources UP-TO-DATE
+> Task :core-audio:processDebugNavigationResources UP-TO-DATE
+> Task :core-audio:parseDebugLocalResources UP-TO-DATE
+> Task :core-audio:generateDebugRFile UP-TO-DATE
+
+> Task :core-data:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-data/build/reports/lint-results-debug.html
+
+> Task :core-data:lintDebug
+> Task :core-audio:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core-audio:mergeDebugShaders UP-TO-DATE
+> Task :core-audio:compileDebugShaders NO-SOURCE
+> Task :core-audio:generateDebugAssets UP-TO-DATE
+> Task :core-audio:mergeDebugAssets UP-TO-DATE
+> Task :core-audio:javaPreCompileDebug UP-TO-DATE
+> Task :core-audio:prepareDebugArtProfile UP-TO-DATE
+> Task :core-audio:prepareLintJarForPublish UP-TO-DATE
+> Task :core-audio:processDebugManifest UP-TO-DATE
+> Task :core-audio:writeDebugAarMetadata UP-TO-DATE
+> Task :core-audio:extractDeepLinksDebug UP-TO-DATE
+> Task :core-audio:compileDebugLibraryResources UP-TO-DATE
+> Task :core-audio:writeDebugLintModelMetadata UP-TO-DATE
+> Task :core-audio:extractProguardFiles UP-TO-DATE
+> Task :core-audio:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core-audio:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :core-audio:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-telecom:checkDebugAarMetadata UP-TO-DATE
+> Task :core-transport:checkDebugAarMetadata UP-TO-DATE
+> Task :core-messaging:lintAnalyzeDebug
+
+> Task :core-messaging:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-messaging/build/reports/lint-results-debug.html
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :core-messaging:lintDebug
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :core-audio:mergeDebugNativeLibs
+> Task :core-audio:stripDebugDebugSymbols
+> Task :core-audio:copyDebugJniLibsProjectAndLocalJars
+> Task :core-audio:compileDebugKotlin
+> Task :core-audio:extractDebugAnnotations UP-TO-DATE
+> Task :core-audio:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-audio:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-audio:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core-audio:processDebugJavaRes UP-TO-DATE
+> Task :core-audio:mergeDebugJavaResource UP-TO-DATE
+> Task :core-audio:syncDebugLibJars UP-TO-DATE
+> Task :core-audio:bundleDebugLocalLintAar
+> Task :core-audio:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-telecom:compileDebugKotlin UP-TO-DATE
+> Task :core-telecom:extractDebugAnnotations UP-TO-DATE
+> Task :core-telecom:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-telecom:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-telecom:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core-telecom:processDebugJavaRes UP-TO-DATE
+> Task :core-telecom:mergeDebugJavaResource UP-TO-DATE
+> Task :core-telecom:syncDebugLibJars UP-TO-DATE
+> Task :core-telecom:bundleDebugLocalLintAar UP-TO-DATE
+> Task :core-transport:compileDebugKotlin UP-TO-DATE
+> Task :core-telecom:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-audio:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-transport:extractDebugAnnotations UP-TO-DATE
+> Task :core-telecom:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-audio:createFullJarDebug UP-TO-DATE
+> Task :core-telecom:createFullJarDebug UP-TO-DATE
+> Task :core-transport:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-transport:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core-transport:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core-transport:processDebugJavaRes UP-TO-DATE
+> Task :core-transport:mergeDebugJavaResource UP-TO-DATE
+> Task :core-transport:syncDebugLibJars UP-TO-DATE
+> Task :core-transport:bundleDebugLocalLintAar UP-TO-DATE
+> Task :core-transport:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-transport:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-transport:createFullJarDebug UP-TO-DATE
+> Task :core-audio:generateDebugLintModel
+> Task :app:kspDebugKotlin UP-TO-DATE
+> Task :core-transport:generateDebugAndroidTestLintModel
+> Task :core-telecom:generateDebugAndroidTestLintModel
+> Task :core-telecom:generateDebugLintModel UP-TO-DATE
+> Task :core-transport:generateDebugLintModel UP-TO-DATE
+> Task :core-audio:generateDebugAndroidTestLintModel
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :core-telecom:generateDebugUnitTestLintModel
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+> Task :core-transport:generateDebugUnitTestLintModel
+> Task :core-audio:generateDebugUnitTestLintModel
+> Task :app:hiltAggregateDepsDebug UP-TO-DATE
+> Task :core-transport:generateDebugLintReportModel
+> Task :core-telecom:generateDebugLintReportModel
+> Task :app:hiltJavaCompileDebug UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :core-audio:generateDebugLintReportModel
+> Task :app:generateDebugAndroidTestLintModel
+> Task :core-telecom:lintAnalyzeDebugAndroidTest
+> Task :app:generateDebugLintReportModel UP-TO-DATE
+> Task :core-transport:lintAnalyzeDebugAndroidTest
+> Task :core-audio:lintAnalyzeDebugAndroidTest
+> Task :app:generateDebugUnitTestLintModel
+> Task :core-telecom:lintAnalyzeDebugUnitTest
+> Task :core-transport:lintAnalyzeDebugUnitTest
+> Task :core-audio:lintAnalyzeDebugUnitTest
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :core-audio:lintAnalyzeDebug
+
+> Task :core-audio:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-audio/build/reports/lint-results-debug.html
+
+> Task :core-audio:lintDebug
+> Task :core-telecom:lintAnalyzeDebug
+
+> Task :core-telecom:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-telecom/build/reports/lint-results-debug.html
+
+> Task :core-telecom:lintDebug
+> Task :core-transport:lintAnalyzeDebug
+
+> Task :core-transport:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/core-transport/build/reports/lint-results-debug.html
+Lint found 1 error and 1 warning. First failure:
+/Users/ar/.gemini/antigravity/scratch/rava-android/core-transport/src/main/kotlin/com/rava/core/transport/wifi/LocalWifiTransport.kt:189: Error: Missing permissions required by ConnectivityManager.registerNetworkCallback: android.permission.ACCESS_NETWORK_STATE [MissingPermission]
+        runCatching { cm.registerNetworkCallback(req, cb) }
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+> Task :core-transport:lintDebug FAILED
+Lint found 1 error, 1 warning. First failure:
+
+/Users/ar/.gemini/antigravity/scratch/rava-android/core-transport/src/main/kotlin/com/rava/core/transport/wifi/LocalWifiTransport.kt:189: Error: Missing permissions required by ConnectivityManager.registerNetworkCallback: android.permission.ACCESS_NETWORK_STATE [MissingPermission]
+        runCatching { cm.registerNetworkCallback(req, cb) }
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "MissingPermission":
+   This check scans through your code and libraries and looks at the APIs
+   being used, and checks this against the set of permissions required to
+   access those APIs. If the code using those APIs is called at runtime, then
+   the program will crash.
+
+   Furthermore, for permissions that are revocable (with targetSdkVersion 23),
+   client code must also be prepared to handle the calls throwing an exception
+   if the user rejects the request for permission at runtime.
+
+
+The full lint text report is located at:
+  /Users/ar/.gemini/antigravity/scratch/rava-android/core-transport/build/intermediates/lint_intermediate_text_report/debug/lintReportDebug/lint-results-debug.txt
+
+> Task :app:lintAnalyzeDebug
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///Users/ar/.gemini/antigravity/scratch/rava-android/app/build/reports/lint-results-debug.html
+Lint found 1 error and 42 warnings. First failure:
+/Users/ar/.gemini/antigravity/scratch/rava-android/app/src/main/AndroidManifest.xml:48: Error: Remove androidx.work.WorkManagerInitializer from your AndroidManifest.xml when using on-demand initialization. [RemoveWorkManagerInitializer from androidx.work]
+    <application
+    ^
+
+
+> Task :app:lintDebug FAILED
+Lint found 1 error, 42 warnings. First failure:
+
+/Users/ar/.gemini/antigravity/scratch/rava-android/app/src/main/AndroidManifest.xml:48: Error: Remove androidx.work.WorkManagerInitializer from your AndroidManifest.xml when using on-demand initialization. [RemoveWorkManagerInitializer from androidx.work]
+    <application
+    ^
+
+   Explanation for issues of type "RemoveWorkManagerInitializer":
+   If an android.app.Application implements
+   androidx.work.Configuration.Provider,
+   the default androidx.startup.InitializationProvider needs to be removed
+   from the
+   AndroidManifest.xml file.
+
+   Vendor: Android Open Source Project
+   Identifier: androidx.work
+   Feedback: https://issuetracker.google.com/issues/new?component=409906
+
+
+The full lint text report is located at:
+  /Users/ar/.gemini/antigravity/scratch/rava-android/app/build/intermediates/lint_intermediate_text_report/debug/lintReportDebug/lint-results-debug.txt
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':core-transport:lintDebug'.
+> Lint found errors in the project; aborting build.
+  
+  Fix the issues identified by lint, or create a baseline to see only new errors.
+  To create a baseline, run `gradlew updateLintBaseline` after adding the following to the module's build.gradle file:
+  ```
+  android {
+      lint {
+          baseline = file("lint-baseline.xml")
+      }
+  }
+  ```
+  For more details, see https://developer.android.com/studio/write/lint#snapshot
+  
+  Lint found 1 error, 1 warning. First failure:
+  
+  /Users/ar/.gemini/antigravity/scratch/rava-android/core-transport/src/main/kotlin/com/rava/core/transport/wifi/LocalWifiTransport.kt:189: Error: Missing permissions required by ConnectivityManager.registerNetworkCallback: android.permission.ACCESS_NETWORK_STATE [MissingPermission]
+          runCatching { cm.registerNetworkCallback(req, cb) }
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  
+     Explanation for issues of type "MissingPermission":
+     This check scans through your code and libraries and looks at the APIs
+     being used, and checks this against the set of permissions required to
+     access those APIs. If the code using those APIs is called at runtime, then
+     the program will crash.
+  
+     Furthermore, for permissions that are revocable (with targetSdkVersion 23),
+     client code must also be prepared to handle the calls throwing an exception
+     if the user rejects the request for permission at runtime.
+  
+  
+  The full lint text report is located at:
+    /Users/ar/.gemini/antigravity/scratch/rava-android/core-transport/build/intermediates/lint_intermediate_text_report/debug/lintReportDebug/lint-results-debug.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:lintDebug'.
+> Lint found errors in the project; aborting build.
+  
+  Fix the issues identified by lint, or create a baseline to see only new errors.
+  To create a baseline, run `gradlew updateLintBaseline` after adding the following to the module's build.gradle file:
+  ```
+  android {
+      lint {
+          baseline = file("lint-baseline.xml")
+      }
+  }
+  ```
+  For more details, see https://developer.android.com/studio/write/lint#snapshot
+  
+  Lint found 1 error, 42 warnings. First failure:
+  
+  /Users/ar/.gemini/antigravity/scratch/rava-android/app/src/main/AndroidManifest.xml:48: Error: Remove androidx.work.WorkManagerInitializer from your AndroidManifest.xml when using on-demand initialization. [RemoveWorkManagerInitializer from androidx.work]
+      <application
+      ^
+  
+     Explanation for issues of type "RemoveWorkManagerInitializer":
+     If an android.app.Application implements
+     androidx.work.Configuration.Provider,
+     the default androidx.startup.InitializationProvider needs to be removed
+     from the
+     AndroidManifest.xml file.
+  
+     Vendor: Android Open Source Project
+     Identifier: androidx.work
+     Feedback: https://issuetracker.google.com/issues/new?component=409906
+  
+  
+  The full lint text report is located at:
+    /Users/ar/.gemini/antigravity/scratch/rava-android/app/build/intermediates/lint_intermediate_text_report/debug/lintReportDebug/lint-results-debug.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+BUILD FAILED in 46s
+343 actionable tasks: 67 executed, 276 up-to-date

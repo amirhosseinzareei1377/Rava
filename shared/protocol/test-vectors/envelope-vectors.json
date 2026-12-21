@@ -1,0 +1,156 @@
+{
+  "protocol": "RAVA Link v1",
+  "version": 1,
+  "vectors": [
+    {
+      "name": "hello_v1_valid",
+      "description": "Valid HELLO handshake message initiating RAVA Link v1 negotiation",
+      "envelope": {
+        "protocol_version": 1,
+        "message_id": "550e8400-e29b-41d4-a716-446655440001",
+        "session_id": "",
+        "device_id": "a1b2c3d4-1111-4222-8333-000000000001",
+        "sequence_number": 1,
+        "timestamp": 1797800000000,
+        "message_type": "HELLO",
+        "correlation_id": "",
+        "payload": {
+          "min_supported_version": 1,
+          "max_supported_version": 1,
+          "device_name": "iPhone 16 Pro",
+          "platform": "ios",
+          "os_version": "18.2",
+          "app_version": "1.0.0"
+        }
+      },
+      "expected_result": "ACCEPT",
+      "expected_reply_type": "HELLO_ACK"
+    },
+    {
+      "name": "hello_unsupported_version",
+      "description": "Peer requesting incompatible protocol version 2 only must be rejected cleanly",
+      "envelope": {
+        "protocol_version": 2,
+        "message_id": "550e8400-e29b-41d4-a716-446655440002",
+        "session_id": "",
+        "device_id": "a1b2c3d4-1111-4222-8333-000000000002",
+        "sequence_number": 1,
+        "timestamp": 1797800001000,
+        "message_type": "HELLO",
+        "correlation_id": "",
+        "payload": {
+          "min_supported_version": 2,
+          "max_supported_version": 2
+        }
+      },
+      "expected_result": "REJECT",
+      "expected_error_code": "ERR_UNSUPPORTED_PROTOCOL_VERSION"
+    },
+    {
+      "name": "call_outgoing_emergency_blocked",
+      "description": "Emergency numbers (e.g., 110, 115, 112, 911) must never be placed through RAVA bridge",
+      "envelope": {
+        "protocol_version": 1,
+        "message_id": "550e8400-e29b-41d4-a716-446655440003",
+        "session_id": "sess-9999",
+        "device_id": "a1b2c3d4-1111-4222-8333-000000000001",
+        "sequence_number": 12,
+        "timestamp": 1797800005000,
+        "message_type": "CALL_OUTGOING_REQUEST",
+        "correlation_id": "",
+        "payload": {
+          "idempotency_key": "dial-emerg-1",
+          "destination_number": "115",
+          "subscription_id": 1,
+          "explicit_user_initiated": true
+        }
+      },
+      "expected_result": "REJECT",
+      "expected_error_code": "ERR_EMERGENCY_CALL_BLOCKED_ON_BRIDGE"
+    },
+    {
+      "name": "call_outgoing_unattended_blocked",
+      "description": "Outgoing call without explicit_user_initiated=true must be rejected",
+      "envelope": {
+        "protocol_version": 1,
+        "message_id": "550e8400-e29b-41d4-a716-446655440004",
+        "session_id": "sess-9999",
+        "device_id": "a1b2c3d4-1111-4222-8333-000000000001",
+        "sequence_number": 13,
+        "timestamp": 1797800006000,
+        "message_type": "CALL_OUTGOING_REQUEST",
+        "correlation_id": "",
+        "payload": {
+          "idempotency_key": "dial-auto-1",
+          "destination_number": "+989121234567",
+          "subscription_id": 1,
+          "explicit_user_initiated": false
+        }
+      },
+      "expected_result": "REJECT",
+      "expected_error_code": "ERR_INVALID_PAYLOAD"
+    },
+    {
+      "name": "sms_persian_unicode_multipart",
+      "description": "Persian UTF-8 SMS payload preserving full RTL Unicode text",
+      "envelope": {
+        "protocol_version": 1,
+        "message_id": "550e8400-e29b-41d4-a716-446655440005",
+        "session_id": "sess-9999",
+        "device_id": "a1b2c3d4-1111-4222-8333-000000000001",
+        "sequence_number": 14,
+        "timestamp": 1797800007000,
+        "message_type": "SMS_SEND",
+        "correlation_id": "",
+        "payload": {
+          "local_message_id": "sms-fa-001",
+          "recipient_number": "+989121234567",
+          "body": "سلام، این یک پیام آزمایشی فارسی برای بررسی ارسال چندبخشی در سامانه راوا است. ۱۲۳۴۵۶۷۸۹۰",
+          "subscription_id": 1
+        }
+      },
+      "expected_result": "ACCEPT",
+      "expected_reply_type": "SMS_STATUS"
+    },
+    {
+      "name": "replay_sequence_rejection",
+      "description": "Duplicate sequence_number within active session must be dropped as replay",
+      "envelope": {
+        "protocol_version": 1,
+        "message_id": "550e8400-e29b-41d4-a716-446655440006",
+        "session_id": "sess-9999",
+        "device_id": "a1b2c3d4-1111-4222-8333-000000000001",
+        "sequence_number": 14,
+        "timestamp": 1797800008000,
+        "message_type": "HEARTBEAT",
+        "correlation_id": "",
+        "payload": {
+          "client_monotonic_ms": 50000,
+          "active_transport": "LOCAL_WIFI"
+        }
+      },
+      "expected_result": "REJECT",
+      "expected_error_code": "ERR_REPLAY_DETECTED"
+    }
+  ],
+  "ble_fragmentation_vectors": [
+    {
+      "name": "mtu_23_split_30_bytes",
+      "negotiated_mtu": 23,
+      "header_bytes": 6,
+      "max_chunk_bytes": 14,
+      "transfer_id": 7,
+      "payload_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d",
+      "expected_fragment_count": 3
+    },
+    {
+      "name": "mtu_247_single_frame",
+      "negotiated_mtu": 247,
+      "header_bytes": 6,
+      "max_chunk_bytes": 238,
+      "transfer_id": 8,
+      "payload_hex": "deadbeefcafe0123456789abcdef",
+      "expected_fragment_count": 1
+    }
+  ]
+}
