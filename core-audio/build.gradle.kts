@@ -44,6 +44,7 @@ android {
 }
 
 dependencies {
+    implementation(libs.dadb)
     implementation(project(":core-compatibility"))
     implementation(libs.androidx.core.ktx)
     implementation(libs.kotlinx.coroutines.core)

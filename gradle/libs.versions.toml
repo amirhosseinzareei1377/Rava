@@ -1,4 +1,5 @@
 [versions]
+dadb = "1.2.7"
 agp = "8.13.0"
 kotlin = "2.1.21"
 ksp = "2.1.21-2.0.2"
@@ -30,6 +31,7 @@ androidxTestExt = "1.2.1"
 espresso = "3.6.1"
 
 [libraries]
+dadb = { module = "dev.mobile:dadb", version.ref = "dadb" }
 androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
 androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
 androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
